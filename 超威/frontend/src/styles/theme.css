@@ -1,0 +1,48 @@
+:root {
+  /* App Brand Colors */
+  --app-primary-color: #1890ff;
+  --app-success-color: #67C23A;
+  --app-warning-color: #E6A23C;
+  --app-danger-color: #F56C6C;
+  --app-info-color: #909399;
+
+  /* Element Plus Overrides */
+  --el-color-primary: var(--app-primary-color);
+  
+  /* Generate shades (Simplified approximation, Element Plus usually calculates these via SCSS or JS, 
+     but for CSS vars we need to be explicit or use color-mix if supported, 
+     but hardcoding is safer for broad support without build tools) 
+  */
+  --el-color-primary-light-3: #4d8aff; /* Lighter shade of 165DFF */
+  --el-color-primary-light-5: #7aaaff;
+  --el-color-primary-light-7: #a3c9ff;
+  --el-color-primary-light-8: #b8d6ff;
+  --el-color-primary-light-9: #e8f3ff;
+  --el-color-primary-dark-2: #1890ff;
+}
+
+/* Global Button Standardization */
+
+/* Primary Action Buttons (Login, Search, Create, Save) */
+/* These should rely on type="primary" which now uses the variable above. */
+
+/* Import/Export Buttons (Custom Style class if type="default" isn't enough) */
+.btn-io {
+  color: #606266;
+  border-color: #dcdfe6;
+}
+.btn-io:hover {
+  color: var(--el-color-primary);
+  border-color: var(--el-color-primary-light-7);
+  background-color: var(--el-color-primary-light-9);
+}
+
+/* Cancel/Close/Reset Buttons */
+/* .btn-reset {
+  Default Element Plus button style is usually fine, just ensuring consistency
+} */
+
+/* Global Table Header Alignment */
+.el-table th.el-table__cell {
+  text-align: center !important;
+}
